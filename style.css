@@ -1,0 +1,183 @@
+ body {
+
+     margin: 0px;
+ }
+ ul{
+    margin:0px;
+    padding:0px;
+ }
+
+ /* header section */
+ header {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 10px;
+ }
+
+ #image-box {
+     height: 100px;
+ }
+
+ .links-box ul {
+     display: flex;
+     list-style-type: none;
+     gap: 30px;
+ }
+
+ .links-box ul a {
+     text-decoration: none;
+     color: black;
+ }
+
+ .links-box ul li a:hover {
+     color: blue;
+     text-decoration: underline;
+ }
+
+@media (max-width: 768px) {
+    header {
+     flex-wrap:wrap;
+     justify-content:center;
+     padding: 5px;
+ }
+  #image-box {
+     width: 100%;
+ }
+ .links-box {
+     display: flex;
+     justify-content: center;
+    width:100%
+ }
+
+
+ 
+
+    }
+
+ 
+/*hero section*/
+ #hero {
+
+     background-color: dodgerblue;
+     background-image: url(hero\ bg\ image.webp);
+    background-size: cover;
+     color: white;
+     padding: 200px 50px;
+
+ }
+
+ .sec-title {
+
+     text-align: center;
+     font-size: 50px
+ }
+ .cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 26px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.enquiry-btn {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  box-shadow: 0 6px 18px #2563eb35;
+}
+
+.booking-btn {
+  background: linear-gradient(135deg, #059669, #10b981);
+  box-shadow: 0 6px 18px #10b98135;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px #00000025;
+}
+
+.cta-btn svg {
+  width: 19px;
+  height: 19px;
+}
+
+@media (max-width: 480px) {
+  .cta-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+ @media (max-width: 768px) {
+ #hero {
+    padding:50px 15px;
+    text-align: center;
+}
+}
+/* about section */
+ #about-box {
+
+     display: flex;
+     padding: 0px 50px;
+     gap: 30px;
+
+ }
+
+ #about-text-box {
+
+     width: 50%;
+ }
+
+ #about-image-box {
+
+     width: 50%
+ }
+
+ #about-image {
+
+     width: 100%;
+
+ }
+ @media (max-width: 768px) {
+ #about-box {
+
+     flex-wrap:wrap;
+     padding: 0px 50px;
+    }
+    #about-image-box,#about-text-box{
+        width:100%
+    }
+
+}
+
+ /* service section */
+
+ #services-box {
+     display: flex;
+     padding: 0px 50px;
+     gap: 30px;
+ }
+
+ .service-box {
+     width: 33.33%;
+ }
+
+ .service-image {
+     width: 100%;
+ }
+  @media (max-width: 768px) {
+ #services-box {
+     flex-wrap:wrap;
+     padding: 0px 10px;
+
+ } 
+ .service-box {
+     width: 100%;
+ }
+
+
+
+}

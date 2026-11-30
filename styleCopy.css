@@ -1,0 +1,50 @@
+ body {
+            margin: 0px;
+        }
+
+        /* header section */
+        #logo-image{
+            height: 100px;
+        }
+
+        div#hero {
+            background-color: dodgerblue;
+            color: white;
+            padding: 50px;
+        }
+
+        h1.sec-title {
+            text-align: center;
+        }
+
+        div#about-box {
+            display: flex;
+            padding: 0px 50px;
+            gap: 30px;
+        }
+
+        div#about-text-box {
+            width: 50%;
+        }
+
+        div#about-image-box {
+            width: 50%;
+        }
+
+        img#about-image {
+            width: 100%;
+        }
+
+        #services-box {
+            display: flex;
+            padding: 0px 50px;
+            gap: 30px;
+        }
+
+        .service-box {
+            width: 33.33%;
+        }
+
+        .service-image {
+            width: 100%;
+        }
